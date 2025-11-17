@@ -1,0 +1,18 @@
+.dialog-pane {
+    -fx-background-color: -fx-off_white;
+}
+
+.dialog-pane .header-panel {
+    -fx-background-color: -fx-off_white;
+}
+
+.dialog-pane .header-panel .label {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -fx-dark_grey;
+    -fx-background-color: -fx-off_white;
+}
+
+.dialog-pane .button-bar {
+    -fx-background-color: -fx-light_grey;
+}

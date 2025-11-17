@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+<StackPane xmlns:fx="http://javafx.com/fxml/1" fx:id="rootStackPane" style="-fx-background-color: transparent;"
+           xmlns="http://javafx.com/javafx/21" fx:controller="cameldown.camelup.client.observer.EndBettingController">
+    <children>
+        <GridPane xmlns:fx="http://javafx.com/fxml/1" fx:id="rootGridPane" alignment="CENTER" maxHeight="540.0" maxWidth="960.0"
+                  minHeight="540.0" minWidth="960.0" prefHeight="540.0" prefWidth="960.0">
+            <GridPane prefHeight="540.0" prefWidth="960.0">
+                <columnConstraints>
+                    <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" percentWidth="5.0" prefWidth="100.0"/>
+                    <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" minWidth="10.0" percentWidth="90.0"
+                                       prefWidth="100.0"/>
+                    <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" percentWidth="5.0" prefWidth="100.0"/>
+                </columnConstraints>
+                <rowConstraints>
+                    <RowConstraints minHeight="10.0" percentHeight="15.0" prefHeight="30.0" vgrow="SOMETIMES"/>
+                    <RowConstraints minHeight="10.0" percentHeight="70.0" prefHeight="30.0" vgrow="SOMETIMES"/>
+                    <RowConstraints minHeight="10.0" percentHeight="15.0" prefHeight="30.0" vgrow="SOMETIMES"/>
+                </rowConstraints>
+                <children>
+                    <Text text="Finalwetten" GridPane.columnIndex="1">
+                        <font>
+                            <Font name="Arial Bold" size="22.0"/>
+                        </font>
+                    </Text>
+                    <Button onAction="#handleClose"
+                            style="-fx-background-radius: 10; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 15, 0.5, 2, 0);"
+                            text="Schließen" GridPane.columnIndex="1" GridPane.rowIndex="2">
+                        <font>
+                            <Font name="System Bold" size="14.0"/>
+                        </font>
+                    </Button>
+                    <GridPane GridPane.columnIndex="1" GridPane.rowIndex="1">
+                        <columnConstraints>
+                            <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" minWidth="10.0" percentWidth="48.0"
+                                               prefWidth="100.0"/>
+                            <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" percentWidth="4.0" prefWidth="100.0"/>
+                            <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" minWidth="10.0" percentWidth="48.0"
+                                               prefWidth="100.0"/>
+                        </columnConstraints>
+                        <rowConstraints>
+                            <RowConstraints minHeight="10.0" percentHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES"/>
+                            <RowConstraints minHeight="10.0" percentHeight="80.0" prefHeight="30.0" vgrow="SOMETIMES"/>
+                            <RowConstraints minHeight="10.0" percentHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES"/>
+                        </rowConstraints>
+                        <children>
+                            <Text text="Letztes Kamel" GridPane.columnIndex="2">
+                                <font>
+                                    <Font size="20.0"/>
+                                </font>
+                            </Text>
+                            <Text text="Sieger-Kamel">
+                                <font>
+                                    <Font size="20.0"/>
+                                </font>
+                            </Text>
+                            <ScrollPane prefHeight="302.0" prefWidth="415.0" GridPane.halignment="CENTER"
+                                        GridPane.rowIndex="1" GridPane.valignment="TOP">
+                                <content>
+                                    <VBox fx:id="firstStack"/>
+                                </content>
+                            </ScrollPane>
+                            <ScrollPane prefHeight="302.0" prefWidth="415.0" GridPane.columnIndex="2"
+                                        GridPane.halignment="CENTER" GridPane.rowIndex="1" GridPane.valignment="TOP">
+                                <content>
+                                    <VBox fx:id="lastStack"/>
+                                </content>
+                            </ScrollPane>
+                        </children>
+                    </GridPane>
+                    <GridPane GridPane.columnIndex="2">
+                        <rowConstraints>
+                            <RowConstraints minHeight="10.0" prefHeight="30.0" valignment="TOP" vgrow="SOMETIMES"/>
+                        </rowConstraints>
+                        <children>
+                            <Button maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity"
+                                    minWidth="-Infinity" mnemonicParsing="false" onAction="#handleClose"
+                                    prefHeight="25.0" prefWidth="25.0"
+                                    style="-fx-background-radius: 8; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 15, 0.5, 2, 0);"
+                                    GridPane.columnIndex="1">
+                                <graphic>
+                                    <ImageView fitHeight="35.0" fitWidth="35.0" pickOnBounds="true"
+                                               preserveRatio="true">
+                                        <image>
+                                            <Image url="@assets/GameSpectate/closeButton.png"/>
+                                        </image>
+                                    </ImageView>
+                                </graphic>
+                                <GridPane.margin>
+                                    <Insets right="15.0" top="15.0"/>
+                                </GridPane.margin>
+                            </Button>
+                        </children>
+                        <columnConstraints>
+                            <ColumnConstraints/>
+                            <ColumnConstraints halignment="RIGHT" minWidth="10.0" prefWidth="100.0"/>
+                        </columnConstraints>
+                    </GridPane>
+                </children>
+            </GridPane>
+            <columnConstraints>
+                <ColumnConstraints/>
+            </columnConstraints>
+            <rowConstraints>
+                <RowConstraints/>
+            </rowConstraints>
+        </GridPane>
+    </children>
+</StackPane>

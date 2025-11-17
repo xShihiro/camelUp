@@ -1,0 +1,210 @@
+#outerContainer {
+    -fx-alignment: top-center;
+    -fx-background-color: rgba(255, 213, 165, 0.4);
+    -fx-background-radius: 32px;
+    -fx-border-radius: 32px;
+    -fx-padding: 2em;
+    -fx-spacing: 4em;
+    -fx-pref-width: 54em;
+    -fx-max-width: 54em;
+    -fx-pref-height: 50em;
+    -fx-max-height: 50em;
+}
+
+#gameServerHeader {
+    -fx-text-fill: -fx-dark_grey;
+    -fx-font-size: 2.5em;
+    -fx-font-weight: 900;
+    -fx-alignment: center;
+    -fx-background-color: -fx-light_grey;
+    -fx-border-color: -fx-dark_grey;
+    -fx-border-width: 2px;
+    -fx-border-radius: 32px;
+    -fx-background-radius: 32px;
+    -fx-pref-width: 48em;
+}
+
+#innerContainer {
+    -fx-alignment: center;
+    -fx-spacing: 1.5em;
+    -fx-pref-height: 50em;
+    -fx-max-height: 50em;
+}
+
+#gamesContainer {
+    -fx-spacing: 1em;
+}
+
+#selectedTabContainer {
+    -fx-fill-width: true;
+    -fx-alignment: center;
+    -fx-border-color: -fx-dark_grey;
+    -fx-background-radius: 32px;
+    -fx-border-radius: 32px;
+    -fx-border-width: 2px;
+    -fx-background-color: -fx-light_grey;
+    -fx-padding: 0.5em;
+    -fx-pref-height: 4em;
+    -fx-max-height: 4em;
+    -fx-pref-width: 34em;
+    -fx-max-width: 34em;
+}
+
+#selectedTabContainer ToggleButton:selected {
+    -fx-background-color: -fx-dark_grey ;
+    -fx-text-fill: -fx-off_white;
+}
+
+#selectedTabContainer ToggleButton {
+    -fx-cursor: hand;
+    -fx-font-weight: bold;
+    -fx-font-size: 1.1em;
+    -fx-background-color: -fx-light_grey;
+    -fx-text-fill: -fx-text_dark;
+    -fx-pref-width: 17em;
+    -fx-padding: 0.5em
+}
+
+#lobbiesButton {
+    -fx-background-radius: 32px 4px 4px 32px;
+    -fx-border-radius: 32px 4px 4px 32px;
+}
+
+#gamesButton {
+    -fx-background-radius: 4px 32px 32px 4px;
+    -fx-border-radius: 4px 32px 32px 4px;
+}
+
+.list-view {
+    -fx-border-color: -fx-dark_grey;
+    -fx-background-radius: 16px;
+    -fx-border-radius: 16px;
+    -fx-border-width: 2px;
+    -fx-background-color: -fx-light_grey;
+    -fx-padding: 0.5em;
+    -fx-pref-width: 34em;
+    -fx-max-width: 34em;
+}
+
+.list-view .list-cell {
+    -fx-cursor: hand;
+    -fx-text-fill: -fx-dark_grey;
+    -fx-background-color: -fx-off_white;
+    -fx-padding: 0.8em;
+    -fx-border-insets: 2px;
+    -fx-border-color: -fx-dark_grey;
+    -fx-background-insets: 3;
+    -fx-border-width: 2px;
+    -fx-background-radius: 32px;
+    -fx-border-radius: 32px;
+}
+
+.list-view .list-cell:filled:hover {
+    -fx-font-weight: bold;
+    -fx-text-fill: -fx-dark_grey;
+}
+
+.list-view .list-cell:filled:selected,
+.list-view .list-cell:filled:focused
+{
+    -fx-font-weight: bold;
+    -fx-text-fill: -fx-blue_primary;
+}
+
+.list-view .list-cell:empty {
+    -fx-cursor: default;
+    -fx-background-color: -fx-light_grey;
+    -fx-border-color: -fx-light_grey;
+}
+
+#gamesListContainer VBox {
+    -fx-spacing: 1em;
+}
+
+#gameLobbyButtonsContainer {
+    -fx-alignment: center;
+    -fx-fill-width: true;
+    -fx-border-color: -fx-dark_grey;
+    -fx-background-radius: 32px;
+    -fx-border-radius: 32px;
+    -fx-border-width: 2px;
+    -fx-background-color: -fx-light_grey;
+    -fx-padding: 0.5em;
+    -fx-pref-width: 34em;
+    -fx-max-width: 34em;
+}
+
+#gameLobbyButtonsContainer Button {
+    -fx-cursor: hand;
+    -fx-background-color: -fx-dark_grey;
+    -fx-text-fill: -fx-off_white;
+    -fx-border-width: 2px;
+    -fx-border-radius: 32px;
+    -fx-background-radius: 32px;
+    -fx-border-color: -fx-dark_grey;
+}
+
+#gameLobbyButtonsContainer Button:hover {
+    -fx-background-color: -fx-light_grey;
+    -fx-text-fill: -fx-dark_grey;
+}
+
+#playerContainer {
+    -fx-fill-height: true;
+    -fx-pref-width: 15em;
+    -fx-max-width: 15em;
+    -fx-spacing: 1em;
+}
+
+#playersHeader {
+    -fx-font-weight: 700;
+    -fx-font-size: 1.3em;
+    -fx-alignment: center;
+    -fx-text-fill: -fx-dark_grey;
+    -fx-border-color: -fx-dark_grey;
+    -fx-background-color: -fx-light_grey;
+    -fx-min-height: 3em;
+    -fx-pref-height: 3em;
+    -fx-pref-width: 12em;
+    -fx-background-radius: 32px;
+    -fx-border-radius: 32px;
+    -fx-border-width: 2px;
+}
+
+#clientsList {
+    -fx-border-color: -fx-dark_grey;
+    -fx-background-radius: 16px;
+    -fx-border-radius: 16px;
+    -fx-border-width: 2px;
+    -fx-background-color: -fx-light_grey;
+    -fx-padding: 0.5em;
+    -fx-pref-width: 15em;
+    -fx-max-width: 15em;
+    -fx-pref-height: 40em;
+}
+
+#clientsList .list-cell {
+    -fx-cursor: default;
+    -fx-text-fill: -fx-dark_grey;
+    -fx-background-color: -fx-off_white;
+    -fx-padding: 0.8em;
+    -fx-border-insets: 2px;
+    -fx-border-color: -fx-dark_grey;
+    -fx-background-insets: 3;
+    -fx-border-width: 2px;
+    -fx-background-radius: 32px;
+    -fx-border-radius: 32px;
+}
+
+#clientsList .list-cell:filled:selected,
+#clientsList .list-cell:filled:hover,
+#clientsList .list-cell:filled:focused
+{
+    -fx-font-weight: bold;
+    -fx-text-fill: -fx-dark_grey;
+}
+
+#clientsList .list-cell:empty {
+    -fx-background-color: -fx-light_grey;
+    -fx-border-color: -fx-light_grey;
+}

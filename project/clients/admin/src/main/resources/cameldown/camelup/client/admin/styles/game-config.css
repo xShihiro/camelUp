@@ -1,0 +1,198 @@
+#scrollContainer {
+    -fx-background-color: transparent;
+}
+
+.scroll-pane {
+    -fx-background-color: transparent;
+    -fx-fit-to-width: true;
+    -fx-fit-to-height: true;
+    -fx-padding: 0;
+    -fx-background-insets: 0;
+}
+
+.scroll-pane:focused,
+.scroll-pane .corner {
+    -fx-background-insets: 0;
+}
+
+.scroll-pane .viewport {
+    -fx-background-color: transparent;
+}
+
+#configContainer {
+    -fx-background-color: -fx-off_white;
+    -fx-padding: 2em;
+    -fx-spacing: 2em;
+    -fx-pref-width: 74em;
+}
+
+#gameConfigHeader {
+    -fx-text-fill: -fx-dark_grey;
+    -fx-font-size: 2.5em;
+    -fx-font-weight: 900;
+    -fx-alignment: center;
+    -fx-background-color: -fx-light_grey;
+    -fx-border-color: -fx-dark_grey;
+    -fx-border-width: 2px;
+    -fx-border-radius: 32px;
+    -fx-background-radius: 32px;
+    -fx-pref-width: 74em;
+}
+
+#centerContainer {
+    -fx-spacing: 2em;
+}
+
+#centerContainer VBox {
+    -fx-pref-width: 37em;
+}
+
+#leftContainer {
+    -fx-spacing: 1.5em;
+}
+
+#rightContainer {
+    -fx-alignment: center;
+}
+
+#gameConfigButtonsContainer {
+    -fx-alignment: center;
+    -fx-fill-width: true;
+    -fx-border-color: -fx-dark_grey;
+    -fx-background-radius: 32px;
+    -fx-border-radius: 32px;
+    -fx-border-width: 2px;
+    -fx-background-color: -fx-light_grey;
+    -fx-padding: 0.5em;
+}
+
+#gameConfigButtonsContainer Button {
+    -fx-cursor: hand;
+    -fx-background-color: -fx-dark_grey;
+    -fx-text-fill: -fx-off_white;
+    -fx-border-width: 2px;
+    -fx-border-radius: 32px;
+    -fx-background-radius: 32px;
+    -fx-border-color: -fx-dark_grey;
+}
+
+#gameConfigButtonsContainer Button:hover {
+    -fx-background-color: -fx-light_grey;
+    -fx-text-fill: -fx-dark_grey;
+}
+
+
+#groupContainer {
+    -fx-border-color: -fx-dark_grey;
+    -fx-background-radius: 16px;
+    -fx-border-radius: 16px;
+    -fx-border-width: 2px;
+    -fx-background-color: -fx-light_grey;
+    -fx-padding: 1em;
+}
+
+#groupHeader {
+    -fx-padding: 0 0 0 0.5em;
+    -fx-text-fill: -fx-dark_grey;
+    -fx-font-size: 1.5em;
+    -fx-font-weight: 700;
+}
+
+#spinnerLabel {
+    -fx-padding: 0 0 0 1em;
+    -fx-text-fill: -fx-dark_grey;
+    -fx-font-size: 1em;
+    -fx-font-weight: 700;
+}
+
+#settingContainer {
+    -fx-padding: 0.25em;
+    -fx-alignment: center;
+    -fx-spacing: 0.25em;
+}
+
+.spinner {
+    -fx-background-color: transparent;
+    -fx-max-width: 10em;
+}
+
+.spinner .text-field {
+    -fx-background-color: -fx-off_white;
+    -fx-text-fill: -fx-dark_grey;
+    -fx-background-radius: 8px 0px 0px 8px;
+    -fx-background-insets: 0.5;
+    -fx-border-radius: 8px 0px 0px 8px;
+    -fx-border-width: 2px;
+    -fx-border-color: -fx-dark_grey;
+}
+
+.spinner .increment-arrow-button {
+    -fx-background-insets: 0.5;
+    -fx-background-radius: 0px 8px 0px 0px;
+    -fx-border-radius: 0px 8px 0px 0px;
+}
+
+.spinner .decrement-arrow-button {
+    -fx-background-insets: 0.5;
+    -fx-background-radius: 0px 0px 8px 0px;
+    -fx-border-radius: 0px 0px 8px 0px;
+}
+
+.spinner .increment-arrow-button:pressed,
+.spinner .decrement-arrow-button:pressed {
+    -fx-background-color: -fx-off_white;
+}
+
+.spinner .increment-arrow-button:pressed .increment-arrow,
+.spinner .decrement-arrow-button:pressed .decrement-arrow {
+    -fx-background-color: -fx-dark_grey;
+}
+
+
+.spinner .increment-arrow-button,
+.spinner .decrement-arrow-button {
+    -fx-cursor: hand;
+    -fx-background-color: -fx-dark_grey;
+    -fx-border-color: -fx-dark_grey;
+    -fx-border-width: 2px;
+}
+
+.spinner .increment-arrow-button .increment-arrow,
+.spinner .decrement-arrow-button .decrement-arrow {
+    -fx-background-color: -fx-off_white;
+}
+
+.choice-box,
+#gameNameField {
+    -fx-text-fill: -fx-dark_grey;
+    -fx-prompt-text-fill: -fx-text_dark;
+    -fx-background-radius: 8px;
+    -fx-background-insets: 0.5;
+    -fx-border-radius: 8px;
+    -fx-border-width: 2px;
+    -fx-border-color: -fx-dark_grey;
+    -fx-background-color: -fx-off_white;
+}
+
+.choice-box .arrow {
+    -fx-background-color: -fx-dark_grey;
+}
+
+.choice-box .context-menu {
+    -fx-background-color: -fx-off_white;
+    -fx-border-radius: 8px;
+    -fx-border-color: -fx-dark_grey;
+    -fx-border-width: 2px;
+}
+
+.choice-box .menu-item:hover {
+    -fx-background-color: -fx-dark_grey;
+}
+
+.choice-box .menu-item:hover > .label {
+    -fx-text-fill: -fx-off_white;
+}
+
+.choice-box:hover {
+    -fx-cursor: hand;
+}

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ListView?>
+
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ToggleButton?>
+<?import javafx.scene.control.ToggleGroup?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.effect.GaussianBlur?>
+<StackPane xmlns="http://javafx.com/javafx"
+           xmlns:fx="http://javafx.com/fxml"
+           fx:controller="cameldown.camelup.client.admin.controllers.LobbyController">
+    <fx:define>
+        <ToggleGroup fx:id="tabGroup"/>
+    </fx:define>
+
+    <ImageView id="background">
+        <effect>
+            <GaussianBlur radius="20"/>
+        </effect>
+    </ImageView>
+    <Pane id="overlay" />
+
+
+    <VBox id="outerContainer">
+        <Label id="gameServerHeader" text="GAME SERVER"/>
+
+        <HBox id="innerContainer">
+                <VBox id="gamesContainer">
+                    <HBox id="selectedTabContainer">
+                        <ToggleButton id="lobbiesButton" text="LOBBIES" toggleGroup="$tabGroup" selected="true" HBox.hgrow="ALWAYS"/>
+                        <ToggleButton id="gamesButton" text="GAMES" toggleGroup="$tabGroup" HBox.hgrow="ALWAYS"/>
+                    </HBox>
+                    <HBox id="gamesListContainer">
+                        <VBox fx:id="gameLobbiesContainer">
+                            <ListView id="lobbyList" fx:id="gameLobbies"  />
+                            <HBox id="gameLobbyButtonsContainer">
+                                <Button text="New Lobby" onAction="#onCreateGameLobbyClick"/>
+                                <Region HBox.hgrow="ALWAYS"/>
+                                <Button fx:id="addPlayersToGameLobbyButton" text="Add Player(s)" onAction="#onAddPlayersToLobbyClick"/>
+                                <Region HBox.hgrow="ALWAYS"/>
+                                <Button fx:id="closeGameLobbyButton" text="Close Lobby" onAction="#onCloseGameLobbyClick"/>
+                                <Region HBox.hgrow="ALWAYS"/>
+                                <Button fx:id="startGameLobbyButton" text="Start Lobby" onAction="#onStartGameLobbyClick"/>
+                            </HBox>
+                        </VBox>
+                        <VBox fx:id="runningGamesContainer" visible="false" managed="false">
+                            <ListView fx:id="activeGames"  />
+                            <HBox id="gameLobbyButtonsContainer">
+                                <Button fx:id="pauseGameButton" text="Pause Game " onAction="#onPauseGameClick"/>
+                                <Region HBox.hgrow="ALWAYS"/>
+                                <Button fx:id="resumeGameButton" text="Resume Game" onAction="#onResumeGameClick"/>
+                                <Region HBox.hgrow="ALWAYS"/>
+                                <Button fx:id="endGameButton" text="End Game" onAction="#onEndGameClick"/>
+                            </HBox>
+                        </VBox>
+                    </HBox>
+                </VBox>
+
+                <VBox id="playerContainer">
+                    <Label id="playersHeader" text="PLAYERS"/>
+                    <ListView fx:id="clients" id="clientsList"  />
+                </VBox>
+
+        </HBox>
+    </VBox>
+</StackPane>

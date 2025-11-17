@@ -1,0 +1,34 @@
+.button {
+    -fx-cursor: hand;
+    -fx-background-color: White;
+}
+
+
+.button:hover {
+    -fx-background-color: #cacaca !important;
+}
+
+.game-cell {
+    -fx-cursor: hand;
+}
+
+.game-cell:hover {
+    -fx-background-color: #cacaca;
+    -fx-background-radius: 10;
+}
+
+.Camel-Button {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-border-width: 0;
+}
+
+.Camel-Button:hover {
+    -fx-background-color: transparent !important;
+    -fx-border-color: transparent !important;
+    -fx-border-width: 0 !important;
+}
+
+.no-spacing .list-cell {
+    -fx-padding: 0;
+}

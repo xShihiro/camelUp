@@ -1,0 +1,2 @@
+# Ignore all the log files in the logs dir
+*.log

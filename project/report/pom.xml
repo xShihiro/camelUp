@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xmlns="http://maven.apache.org/POM/4.0.0"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <parent>
+        <groupId>cameldown.camelup</groupId>
+        <artifactId>camel-up</artifactId>
+        <version>1.0.0</version>
+    </parent>
+
+    <description>
+        Aggregates generated test reports for child modules (listed dependencies)
+        into a single file.
+    </description>
+
+    <groupId>cameldown.camelup.report</groupId>
+    <artifactId>report</artifactId>
+
+    <dependencies>
+        <!-- List all modules which should be included in the test report here -->
+        <dependency>
+            <groupId>cameldown.camelup.client.core</groupId>
+            <artifactId>core</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>cameldown.camelup</groupId>
+            <artifactId>server</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>cameldown.camelup.client.observer</groupId>
+            <artifactId>observer</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>cameldown.camelup.client.engine</groupId>
+            <artifactId>engine</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>cameldown.camelup.client.admin</groupId>
+            <artifactId>admin</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>cameldown.camelup.client.player</groupId>
+            <artifactId>player</artifactId>
+        </dependency>
+    </dependencies>
+
+    <build>
+        <plugins>
+            <plugin>
+                <!-- create aggregated Jacoco Report for all listed dependencies -->
+                <groupId>org.jacoco</groupId>
+                <artifactId>jacoco-maven-plugin</artifactId>
+                <executions>
+                    <execution>
+                        <id>report-aggregate</id>
+                        <phase>verify</phase>
+                        <goals>
+                            <goal>report-aggregate</goal>
+                        </goals>
+                    </execution>
+                </executions>
+            </plugin>
+        </plugins>
+    </build>
+
+</project>

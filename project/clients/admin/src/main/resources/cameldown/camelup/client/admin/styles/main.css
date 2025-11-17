@@ -1,0 +1,36 @@
+@import url("port.css");
+@import url("lobby.css");
+@import url("game-config.css");
+@import url("select-players-popup.css");
+@import url("alert.css");
+
+* {
+    -fx-off_white: #FFD5A5;
+    -fx-text_dark: #E0A587;
+    -fx-text_light: #E0A587;
+    -fx-light_grey: #99705E;
+    -fx-dark_grey: #442A0F;
+    -fx-blue_primary: #5C72FE;
+}
+
+.root {
+    -fx-padding: 0;
+}
+
+#background {
+    -fx-image: url("../assets/background.png");
+}
+
+#playerCountContainer {
+    -fx-alignment: center;
+    -fx-spacing: 0.2em;
+}
+
+#clientCellContainer {
+    -fx-alignment: center-left;
+    -fx-spacing: 0.2em;
+}
+
+#user {
+    -fx-image: url('../assets/user.png');
+}

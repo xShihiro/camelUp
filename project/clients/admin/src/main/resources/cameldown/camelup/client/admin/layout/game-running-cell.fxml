@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.HBox?>
+
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.image.ImageView?>
+<HBox xmlns:fx="http://javafx.com/fxml"
+      spacing="10">
+    <Label fx:id="gameId" text="# 01" />
+    <Region HBox.hgrow="ALWAYS"/>
+    <Label fx:id="gameStatus" text="RUNNING" />
+    <Region HBox.hgrow="ALWAYS"/>
+    <HBox id="playerCountContainer">
+        <Label fx:id="playerCount" text="0/999" />
+        <ImageView id="user" preserveRatio="true" fitWidth="12" />
+    </HBox>
+</HBox>

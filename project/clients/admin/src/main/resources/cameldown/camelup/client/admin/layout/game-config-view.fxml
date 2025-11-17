@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<StackPane xmlns:fx="http://javafx.com/fxml"
+           xmlns="http://javafx.com/javafx">
+
+    <ScrollPane id="scrollContainer">
+
+        <VBox id="configContainer">
+            <Label id="gameConfigHeader" text="LOBBY EINSTELLUNGEN"/>
+
+            <VBox id="groupContainer">
+                <HBox id="settingContainer">
+                    <Label id="spinnerLabel" text="Game name"/>
+                    <Region HBox.hgrow="ALWAYS"/>
+                    <TextField id="gameNameField" fx:id="name" promptText="Name" onAction="#onConfirmClick"/>
+                </HBox>
+            </VBox>
+
+            <HBox id="centerContainer">
+                <VBox id="leftContainer">
+                    <VBox>
+                        <Label id="groupHeader" text="SPIELER"/>
+                        <VBox id="groupContainer">
+                            <HBox id="settingContainer">
+                                <Label id="spinnerLabel" text="Max Players"/>
+                                <Region HBox.hgrow="ALWAYS"/>
+                                <Spinner fx:id="maxPlayerCount"/>
+                            </HBox>
+                        </VBox>
+                    </VBox>
+
+                    <VBox>
+                        <Label id="groupHeader" text="SPIELFELD"/>
+                        <VBox id="groupContainer">
+                            <HBox id="settingContainer">
+                                <Label id="spinnerLabel" text="Number of fields"/>
+                                <Region HBox.hgrow="ALWAYS"/>
+                                <Spinner fx:id="numberOfFields"/>
+                            </HBox>
+                        </VBox>
+                    </VBox>
+
+                    <VBox>
+                        <Label id="groupHeader" text="KAMELE"/>
+                        <VBox id="groupContainer">
+                            <HBox id="settingContainer">
+                                <Label id="spinnerLabel" text="Number of camels"/>
+                                <Region HBox.hgrow="ALWAYS"/>
+                                <Spinner fx:id="numberOfForwardCamels"/>
+                            </HBox>
+                            <HBox id="settingContainer">
+                                <Label id="spinnerLabel" text="Number of betting-slips"/>
+                                <Region HBox.hgrow="ALWAYS"/>
+                                <Spinner fx:id="numberOfBettingSlipsPerCamel"/>
+                            </HBox>
+                        </VBox>
+                    </VBox>
+
+                </VBox>
+
+                <Region HBox.hgrow="ALWAYS"/>
+
+                <VBox id="rightContainer">
+
+                    <VBox>
+                        <Label id="groupHeader" text="SPIELMECHANIK"/>
+                        <VBox id="groupContainer">
+                            <HBox id="settingContainer">
+                                <Label id="spinnerLabel" text="Max Dice Roll"/>
+                                <Region HBox.hgrow="ALWAYS"/>
+                                <Spinner fx:id="maxDiceRollResult"/>
+                            </HBox>
+                            <HBox id="settingContainer">
+                                <Label id="spinnerLabel" text="Max Turns"/>
+                                <Region HBox.hgrow="ALWAYS"/>
+                                <Spinner fx:id="maxTurns"/>
+                            </HBox>
+                            <HBox id="settingContainer">
+                                <Label id="spinnerLabel" text="Visualization Time"/>
+                                <Region HBox.hgrow="ALWAYS"/>
+                                <Spinner fx:id="visualizationTime"/>
+                                <ChoiceBox fx:id="visualizationTimeUnit"/>
+                            </HBox>
+                            <HBox id="settingContainer">
+                                <Label id="spinnerLabel" text="Thinking Time"/>
+                                <Region HBox.hgrow="ALWAYS"/>
+                                <Spinner fx:id="thinkingTime"/>
+                                <ChoiceBox fx:id="thinkingTimeUnit"/>
+                            </HBox>
+                            <HBox id="settingContainer">
+                                <Label id="spinnerLabel" text="Max game duration"/>
+                                <Region HBox.hgrow="ALWAYS"/>
+                                <Spinner fx:id="maxGameDuration"/>
+                                <ChoiceBox fx:id="maxGameDurationUnit"/>
+                            </HBox>
+                        </VBox>
+
+                    </VBox>
+
+                </VBox>
+            </HBox>
+
+            <VBox>
+                <Label id="groupHeader" text="SPIELREGELN"/>
+                <VBox id="groupContainer">
+                    <HBox id="settingContainer">
+                        <Label id="spinnerLabel" text="Illegal move penalty"/>
+                        <Region HBox.hgrow="ALWAYS"/>
+                        <ChoiceBox fx:id="illegalMovePenalty"/>
+                    </HBox>
+                </VBox>
+            </VBox>
+
+            <HBox id="gameConfigButtonsContainer">
+                <Button fx:id="resetConfigurationButton" text="Reset Config" onAction="#onResetConfigClick"/>
+                <Region HBox.hgrow="ALWAYS"/>
+                <Button fx:id="loadConfigurationButton" text="Load Config" onAction="#onLoadConfigClick"/>
+                <Region HBox.hgrow="ALWAYS"/>
+                <Button fx:id="saveGameButton" text="Save Config" onAction="#onSaveConfigClick"/>
+                <Region HBox.hgrow="ALWAYS"/>
+                <Button fx:id="createLobbyButton" text="Create Lobby" onAction="#onConfirmClick"/>
+            </HBox>
+        </VBox>
+
+    </ScrollPane>
+</StackPane>

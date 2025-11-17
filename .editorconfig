@@ -1,0 +1,42 @@
+# EditorConfig documentation: https://editorconfig.org
+
+# top-most EditorConfig file
+root = true
+
+# Unix-style newlines with a newline ending every file
+[*]
+end_of_line = lf
+
+[*.java]
+charset = utf-8
+indent_style = space
+indent_size = 4
+
+# Markdown
+[*.md]
+charset = utf-8
+indent_style = space
+
+[*.{yml,yaml}]
+charset = utf-8
+indent_style = space
+indent_size = 2
+
+[*.json]
+charset = utf-8
+indent_style = space
+indent_size = 4
+
+# Shell script
+[*.sh]
+end_of_line = lf
+insert_final_newline = true
+charset = utf-8
+indent_style = space
+indent_size = 4
+
+# LaTeX documents
+[*.tex]
+charset = utf-8
+indent_style = space
+indent_size = 4
